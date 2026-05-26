@@ -1,0 +1,452 @@
+/* ── Layout ── */
+.shell {
+  display: flex;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  background: var(--oxford-blue);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow-y: auto;
+  padding: 24px 20px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.logoImg {
+  width: 140px;
+  height: auto;
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logoTitle {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.logoSub {
+  font-size: 11px;
+  opacity: 0.55;
+  margin-top: 2px;
+}
+
+.sideStats {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,.07);
+  border-radius: var(--radius);
+  padding: 14px 12px;
+  margin-bottom: 24px;
+  gap: 0;
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.statNum {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 10px;
+  opacity: 0.55;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+.statDivider {
+  width: 1px;
+  height: 28px;
+  background: rgba(255,255,255,.15);
+}
+
+.sideSection {
+  margin-bottom: 24px;
+}
+
+.sideSectionTitle {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  opacity: 0.45;
+  margin-bottom: 10px;
+}
+
+.sideItem {
+  display: flex;
+  gap: 8px;
+  font-size: 12.5px;
+  opacity: 0.75;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.sideIcon {
+  flex-shrink: 0;
+}
+
+.starterChip {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.1);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background .15s;
+  opacity: 0.8;
+}
+
+.starterChip:hover {
+  background: rgba(255,255,255,.13);
+  opacity: 1;
+}
+
+.clearBtn {
+  margin-top: auto;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.15);
+  color: rgba(255,255,255,.7);
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+  transition: all .15s;
+}
+
+.clearBtn:hover {
+  background: rgba(255,255,255,.14);
+  color: #fff;
+}
+
+/* ── Main ── */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* ── Messages ── */
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px 0 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Welcome ── */
+.welcome {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 32px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.welcomeTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--oxford-blue);
+  margin-bottom: 12px;
+}
+
+.welcomeSub {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.starters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.starterCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  cursor: pointer;
+  transition: all .15s;
+  box-shadow: var(--shadow);
+}
+
+.starterCard:hover {
+  border-color: var(--oxford-blue);
+  box-shadow: 0 2px 8px rgba(0,33,71,.12);
+}
+
+/* ── Message bubbles ── */
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 8px 32px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.messageUser {
+  flex-direction: row-reverse;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  background: var(--oxford-blue);
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.bubble {
+  max-width: 80%;
+  background: var(--surface);
+  border-radius: 14px;
+  border-bottom-left-radius: 4px;
+  padding: 14px 18px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.messageUser .bubble {
+  background: var(--oxford-blue);
+  color: #fff;
+  border-radius: 14px;
+  border-bottom-right-radius: 4px;
+  border-color: transparent;
+}
+
+/* ── Thinking dots ── */
+.thinking {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 8px 32px 8px 76px;
+}
+
+.thinking span {
+  width: 7px;
+  height: 7px;
+  background: var(--oxford-blue);
+  border-radius: 50%;
+  opacity: .4;
+  animation: bounce .9s infinite;
+}
+
+.thinking span:nth-child(2) { animation-delay: .15s; }
+.thinking span:nth-child(3) { animation-delay: .3s; }
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); opacity: .4; }
+  50% { transform: translateY(-5px); opacity: 1; }
+}
+
+/* ── Input bar ── */
+.inputBar {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 16px 32px 12px;
+}
+
+.docPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent-light);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 20px;
+  padding: 4px 12px 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.docPill button {
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0;
+  margin-left: 2px;
+}
+
+.inputForm {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+  transition: border-color .15s;
+}
+
+.inputForm:focus-within {
+  border-color: var(--oxford-blue);
+}
+
+.textarea {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: var(--text);
+  resize: none;
+  min-height: 24px;
+  max-height: 160px;
+  line-height: 1.5;
+  font-family: inherit;
+}
+
+.textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.inputActions {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+}
+
+.uploadBtn {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all .15s;
+  flex-shrink: 0;
+}
+
+.uploadBtn:hover {
+  background: var(--border);
+}
+
+.sendBtn {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--oxford-blue);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all .15s;
+  flex-shrink: 0;
+}
+
+.sendBtn:hover:not(:disabled) {
+  background: var(--oxford-blue-light);
+}
+
+.sendBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.disclaimer {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* ── Markdown content ── */
+.mdContent { }
+.mdH2 { font-size: 16px; font-weight: 700; color: var(--oxford-blue); margin: 14px 0 6px; }
+.mdH3 { font-size: 14px; font-weight: 700; color: var(--oxford-blue); margin: 12px 0 4px; }
+.mdBold { font-weight: 700; margin: 6px 0; }
+.mdP { margin: 4px 0; }
+.mdUl, .mdOl { padding-left: 20px; margin: 6px 0; }
+.mdUl li, .mdOl li { margin-bottom: 4px; }
+.mdSpacer { height: 8px; }
+
+/* ── Spinner ── */
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+  .starters { grid-template-columns: 1fr; }
+  .message { padding: 8px 16px; }
+  .inputBar { padding: 12px 16px 10px; }
+  .thinking { padding-left: 16px; }
+}
